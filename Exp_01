@@ -1,0 +1,14 @@
+knowledge = [
+    ("Python", "Programming Language"),
+    ("SQL", "Database Language"),
+    ("HTML", "Markup Language"),
+    ("AI", "Technology")
+]
+search = input("Enter a topic to search: ")
+found = False
+for topic, meaning in knowledge:
+    if topic.lower() == search.lower():
+        print(topic, "is a", meaning)
+        found = True
+if not found:
+    print("Knowledge not found.")
