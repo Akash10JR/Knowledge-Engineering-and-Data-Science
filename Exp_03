@@ -1,0 +1,15 @@
+courses = {
+    "Python": ["AI", "Data Science", "Web Development"],
+    "Java": ["Web Development", "App Development"],
+    "C": ["Embedded Systems", "Programming"]
+}
+skill = input("Enter your skill: ").title()
+interest = input("Enter your interest: ").title()
+if skill in courses:
+    recommendations = courses[skill]
+    if interest in recommendations:
+        print("Recommended Course:", interest)
+    else:
+        print("Available Courses:", recommendations)
+else:
+    print("No matching courses found.")
