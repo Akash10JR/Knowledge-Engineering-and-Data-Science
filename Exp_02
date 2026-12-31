@@ -1,0 +1,12 @@
+knowledge = []
+n = int(input("Enter number of students: "))
+for i in range(n):
+    name = input("Enter student name: ")
+    subject = input("Enter favourite subject: ")
+    rating = int(input("Rate the subject (1-5): "))
+    knowledge.append((name, subject, rating))
+print("\nCollected Knowledge:")
+for student in knowledge:
+    print(student)
+average = sum(s[2] for s in knowledge) / n
+print("Average Rating:", average)
